@@ -64,7 +64,8 @@ A code such as `frugivore/granivore` produces two records. Guild-derived records
 | Data Handling | pandas |
 | Taxonomy Lookup (optional) | GBIF species-match web service |
 | Reference Data | `_general_intxn_TEMPLATE.xlsx`, `interactions.csv` |
-| AI Assistance | Claude Sonnet 5.5 (Anthropic), used to help develop parts of the program, specifically the function that reads tables without ruled lines (_unruled_table), and to draft this README |
+
+AI Assistance: Claude Sonnet 5.5 (Anthropic) assisted with development of the unruled-table extraction function (_unruled_table) and drafting of this README.
 
 ## Installation
 
@@ -98,7 +99,7 @@ The template and `interactions.csv` are found automatically when they are in the
 
 
 ## Usage
-Replace filenames and keywords as needed.
+
 ```bash
 python extract_interactions.py paper.pdf --keyword "Table 1"
 ```
